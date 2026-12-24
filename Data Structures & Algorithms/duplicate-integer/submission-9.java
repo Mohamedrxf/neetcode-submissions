@@ -1,0 +1,17 @@
+class Solution {
+    public boolean hasDuplicate(int[] nums) {
+        int n = nums.length;
+        HashSet<Integer> set = new HashSet<>();
+
+        for(int num : nums)
+        {
+            while(set.contains(num))
+            {
+                return true;
+            }
+            set.add(num);
+            
+        }
+        return false;
+    }
+}
